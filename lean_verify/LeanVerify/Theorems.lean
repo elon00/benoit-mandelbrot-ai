@@ -1,0 +1,7 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms benoit_mandelbrot_ai_curve_price_nonzero
+#print axioms benoit_mandelbrot_ai_unauthorized_disburse_rejected
+#print axioms benoit_mandelbrot_ai_over_reserve_disburse_rejected
+#print axioms benoit_mandelbrot_ai_disburse_conserves_reserve
+end LeanVerify
